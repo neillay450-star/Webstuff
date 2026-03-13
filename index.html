@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Team Members Name</title>
+       <style>
+       body {
+         background-image: url('slb.jpg')   
+       }
+       li {
+         color: brown;
+       }
+       </style>
+    </head>
+<body>
+    <h1 style="color:blue" id="Teamname">Team Members Name</h1>
+    <p>
+        <ul>
+            <li>Rakshith</li>
+            <li>Neillay</li>
+            <li>Sujeet</li>
+            <li>Derwin</li>
+        </ul>  
+    </p>
+    <button id="clk"  type="button" style="background-color: red;">Click Me!</button>
+    <script>
+        var buton = document.getElementById("clk");
+        var heads = document.getElementById("Teamname")
+
+        buton.addEventListener("click",()=>{
+            heads.textContent="Name of team members"
+            console.log(document);
+            
+        })
+    </script>
+    
+</body>
+</html>
